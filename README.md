@@ -68,4 +68,4 @@ SmartEMR은 의료기관의 환자 관리부터 예약, 접수, 진료, 처방 �
 ![진료 처방 화면](./Images/Screens/consultationwithorder.png)
 
 ### 수납
-![수납 화면](./Images/Screens/pay.png)
+![수납 화면](./Images/Screens/payment.png)
