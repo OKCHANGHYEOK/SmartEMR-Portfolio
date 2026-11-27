@@ -6,7 +6,7 @@
   <meta name="description" content="SmartEMR 개인 프로젝트 포트폴리오">
   <title>SmartEMR | Project Portfolio</title>
 
-  <link rel="stylesheet" href="./sytle.css"/>
+  <link rel="stylesheet" href="./sytle.css" />
 </head>
 <body>
   <header>
@@ -15,10 +15,10 @@
       <h1>SmartEMR</h1>
       <div class="subtitle">의료기관 업무 관리 시스템</div>
       <p class="hero-desc">
-        SmartEMR 은 환자 관리부터 예약, 접수, 진료, 처방 및 수납까지 이어지는 의료기관의 업무 흐름을
+        SmartEMR은 환자 관리부터 예약, 접수, 진료, 처방 및 수납까지 이어지는 의료기관의 업무 흐름을
         관리하기 위해 개발한 개인 프로젝트입니다.
         <br>
-        WPF 클라이언트와 FastAPI 벡엔드를 분리하고, SQL Server 를 통해 데이터를 관리하도록 구성했습니다.
+        WPF 클라이언트와 FastAPI 백엔드를 분리하고, SQL Server를 통해 데이터를 관리하도록 구성했습니다.
       </p>
       <div class="hero-actions">
         <a class="button primary" href="#resources">프로젝트 자료 보기</a>
@@ -34,6 +34,8 @@
       <a href="#features">주요 기능</a>
       <a href="#architecture">아키텍처</a>
       <a href="#engineering">기술적 개선</a>
+      <a href="#ai-usage">AI 활용</a>
+      <a href="#screens">주요 화면</a>
       <a href="#demo">시연 영상</a>
       <a href="#resources">프로젝트 자료</a>
     </div>
@@ -67,17 +69,30 @@
         <article class="card">
           <h3>Client</h3>
           <p>C# 기반 WPF 데스크톱 애플리케이션</p>
-          <div class="tag-list"><span class="tag">C#</span><span class="tag">WPF</span><span class="tag">MVVM</span><span class="tag">DI</span><span class="tag">WebView2</span></div>
+          <div class="tag-list">
+            <span class="tag">C#</span><span class="tag">WPF</span><span class="tag">MVVM</span><span class="tag">DI</span><span class="tag">WebView2</span>
+          </div>
         </article>
         <article class="card">
           <h3>Backend</h3>
           <p>HTTP API 및 인증·업무 로직 처리</p>
-          <div class="tag-list"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span><span class="tag">aioodbc</span><span class="tag">JWT</span></div>
+          <div class="tag-list">
+            <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span><span class="tag">aioodbc</span><span class="tag">JWT</span>
+          </div>
         </article>
         <article class="card">
-          <h3>Database & Tools</h3>
+          <h3>Database &amp; Tools</h3>
           <p>관계형 데이터 관리 및 개발 도구</p>
-          <div class="tag-list"><span class="tag">Microsoft SQL Server</span><span class="tag">Stored Procedure</span><span class="tag">Git</span><span class="tag">Visual Studio</span><span class="tag">VS Code</span></div>
+          <div class="tag-list">
+            <span class="tag">Microsoft SQL Server</span><span class="tag">Stored Procedure</span><span class="tag">Git</span><span class="tag">Visual Studio</span><span class="tag">VS Code</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>AI Tools</h3>
+          <p>AI 기반 개발 보조 및 기술 검토</p>
+          <div class="tag-list">
+            <span class="tag">ChatGPT</span><span class="tag">GitHub Copilot</span>
+          </div>
         </article>
       </div>
     </section>
@@ -86,7 +101,7 @@
       <div class="section-head">
         <div class="section-no">03 / FEATURES</div>
         <h2>주요 기능</h2>
-        <p class="lead">환자 정보를 중심으로 예약,접수,진료,처방,수납으로 이어지는 의료 업무 프로세스를 구현했습니다.</p>
+        <p class="lead">환자 정보를 중심으로 예약, 접수, 진료, 처방, 수납으로 이어지는 의료 업무 프로세스를 구현했습니다.</p>
       </div>
       <div class="feature-grid">
         <article class="card"><div class="feature-mark">01</div><h3>환자 관리</h3><p>환자 등록·수정, 검색 및 이력 조회</p></article>
@@ -153,24 +168,65 @@
       </div>
     </section>
 
+    <section id="ai-usage">
+      <div class="section-head">
+        <div class="section-no">06 / AI UTILIZATION</div>
+        <h2>AI 도구 활용</h2>
+        <p class="lead">AI 도구를 개발 보조 수단으로 활용해 문제 해결 과정과 개발 생산성을 개선했습니다.</p>
+      </div>
+      <div class="improve-grid">
+        <article class="card improve-card">
+          <h3>ChatGPT</h3>
+          <ul>
+            <li>시스템 아키텍처 및 데이터 설계 방향 검토</li>
+            <li>기술적인 문제 분석 및 구현 대안 탐색</li>
+            <li>코드 리뷰와 개발 과정에서의 기술적 의사결정 보조</li>
+            <li>
+              활용 사례 : API 통신 시 DataStore 를 전역 서비스 로케이터에서 참조하던 방식에서
+              뷰모델이 필요로 하는 도메인 서비스를 주입하도록 DI 방식으로 변경하여 아키텍처 구조 개선
+            </li>
+          </ul>
+        </article>
+        <article class="card improve-card">
+          <h3>GitHub Copilot</h3>
+          <ul>
+            <li>반복적인 코드 작성 및 자동 완성</li>
+            <li>기존 코드 구조를 고려한 구현 보조</li>
+            <li>반복 작업을 줄여 개발 생산성 개선</li>
+            <li>활용 사례 : 진료 소견 입력창과 같이 복잡한 커맨드나 UI 구성을 필요로 하는 컨트롤을
+                구현하는데 활용하여 개발 소요 시간 단축                
+            </li>
+          </ul>
+        </article>
+        <article class="card improve-card">
+          <h3>결과 검증 및 활용 원칙</h3>
+          <ul>
+            <li>AI가 제안한 코드와 설계의 적절성을 직접 검토</li>
+            <li>실제 실행 및 테스트를 통한 동작 여부 확인</li>
+            <li>프로젝트 요구사항과 기존 구조에 맞게 필요한 부분을 수정·적용</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
     <section id="screens">
       <div class="section-head">
-        <div class="section-no">06 / SCREENSHOTS</div>
+        <div class="section-no">07 / SCREENSHOTS</div>
         <h2>주요 화면</h2>
-        <p class="lead">실제 프로그램 화면 캡처를 추가해 구현 결과를 확인할 수 있도록 구성하세요.</p>
+        <p class="lead">주요 업무 화면을 캡처해 실제 구현 결과를 확인할 수 있도록 구성했습니다.</p>
       </div>
       <div class="feature-grid">
         <div class="media-placeholder">
           <p><strong style="font-size: large;">로그인 화면</strong></p>
-          <img src="./Images/Screens/login.png" alt="환자 관리 화면 캡처">
+          <img src="./Images/Screens/login.png" alt="로그인 화면 캡처">
         </div>
         <div class="media-placeholder">
-            <p><strong style="font-size: large;">예약 화면</strong></p>
-            <img src="./Images/Screens/reservation.png" alt="예약 화면 캡처">
+          <p><strong style="font-size: large;">예약 화면</strong></p>
+          <img src="./Images/Screens/reservation.png" alt="예약 화면 캡처">
         </div>
         <div class="media-placeholder">
-            <p><strong style="font-size: large;">접수 화면</strong></p>
-            <img src="./Images/Screens/desk.png" alt="접수 화면 캡처">
+          <p><strong style="font-size: large;">접수 화면</strong></p>
+          <img src="./Images/Screens/desk.png" alt="접수 화면 캡처">
         </div>
         <div class="media-placeholder">
           <p><strong style="font-size: large;">진료 화면</strong></p>
@@ -189,7 +245,7 @@
 
     <section id="demo">
       <div class="section-head">
-        <div class="section-no">07 / DEMO</div>
+        <div class="section-no">08 / DEMO</div>
         <h2>시연 영상</h2>
       </div>
       <div class="media-placeholder">
@@ -198,41 +254,40 @@
           <video controls width="100%" height="auto" style="max-width: 800px; margin-top: 10px;">
             <source src="./Videos/portfolio-preview.mp4" type="video/mp4">
             Your browser does not support the video tag.
+          </video>
         </div>
       </div>
     </section>
 
     <section id="resources">
       <div class="section-head">
-        <div class="section-no">08 / RESOURCES</div>
+        <div class="section-no">09 / RESOURCES</div>
         <h2>프로젝트 자료</h2>
         <p class="lead">소스 코드와 상세 문서를 확인할 수 있는 링크를 모아두는 영역입니다.</p>
         <p class="lead" style="font-size: small;">* 클라이언트 소스 코드는 별도 관리 정책에 따라 비공개로 유지하고 있으며, 주요 구현 내용은 본 포트폴리오에서 확인하실 수 있습니다.</p>
       </div>
       <div class="resource-list">
-    <div class="resource">
-        <strong>GitHub Repository</strong>
-        <div>
+        <div class="resource">
+          <strong>GitHub Repository</strong>
+          <div>
             <span class="link-git">SmartEMR-WPF :</span>
             <span class="repo-private">Private Repository</span>
-        </div>
-        <div>
+          </div>
+          <div>
             <span class="link-git">SmartEMR-API :</span>
             <a href="https://github.com/OKCHANGHYEOK/SmartEMR-API">
-                https://github.com/OKCHANGHYEOK/SmartEMR-API
+              https://github.com/OKCHANGHYEOK/SmartEMR-API
             </a>
+          </div>
         </div>
-    </div>
         <div class="resource">
           <strong>README</strong>
-          <span>
-            <a href="./README.md">View README</a>
-          </span>
+          <span><a href="./README.md">View README</a></span>
         </div>
         <div class="resource">
           <strong>Development Log</strong>
           <span>
-            <a href="https://app.notion.com/p/SmartEMR-395273696b2480a48e23c2a11065eeb1" target="_blank">
+            <a href="https://app.notion.com/p/SmartEMR-395273696b2480a48e23c2a11065eeb1" target="_blank" rel="noopener noreferrer">
               View Development History
             </a>
           </span>
@@ -245,9 +300,7 @@
         </div>
         <div class="resource">
           <strong>Demo Video</strong>
-          <span>
-            <a href="./Videos/portfolio-preview.mp4" target="_blank">View Demo Video</a>
-          </span>
+          <span><a href="./Videos/portfolio-preview.mp4" target="_blank" rel="noopener noreferrer">View Demo Video</a></span>
         </div>
       </div>
       <p class="note">※ 공개 저장소에 올리기 전에는 실제 서비스 계정, 인증 정보, API 키, 개인정보 및 운영 데이터가 포함되지 않았는지 확인하세요.</p>
@@ -259,18 +312,18 @@
   </footer>
 
   <script>
-      const sections = document.querySelectorAll("main section");
-      const navLinks = document.querySelectorAll("nav a");
+    const sections = document.querySelectorAll("main section");
+    const navLinks = document.querySelectorAll("nav a");
 
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const currentId = entry.target.id;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const currentId = entry.target.id;
 
-            navLinks.forEach(link => {
-              link.classList.toggle(
-                "active",
-                link.getAttribute("href") === `#${currentId}`
+          navLinks.forEach(link => {
+            link.classList.toggle(
+              "active",
+              link.getAttribute("href") === `#${currentId}`
             );
           });
         }
